@@ -11,6 +11,9 @@
 <pre>ts.delete('my_task')</pre>
 
 ### Explicitly run a specific task
+<pre>ts.run('my_task')</pre>
+
+### Associate the TaskScheduler handle with a specific task without running it
 <pre>ts.activate('my_task')</pre>
 
 ### Save the current task. Only sensical if a trigger has been set.

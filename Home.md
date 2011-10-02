@@ -23,10 +23,10 @@ trigger = {
     :weeks          => TaskScheduler::FIRST_WEEK | TaskScheduler::LAST_WEEK,
       :days_of_week => TaskScheduler::MONDAY | TaskScheduler::FRIDAY,
       :months       => TaskScheduler::APRIL | TaskScheduler::MAY
-    }
   }
+}
 
-  ts.new_work_item('my_task', trigger)
-  ts.application_name = 'notepad.exe'
-  ts.save
+ts.new_work_item('my_task', trigger)
+ts.application_name = 'notepad.exe'
+ts.save
 </pre>

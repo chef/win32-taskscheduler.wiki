@@ -9,6 +9,9 @@ include Win32
 
 ts = TaskScheduler.new
 
+# This trigger will create a task that runs the first and last week of April and May
+# on Monday and Friday. It will start running on April 25th, 2014 at 11:05pm.
+
 trigger = {
   :start_year   => 2014,
   :start_month  => 4,

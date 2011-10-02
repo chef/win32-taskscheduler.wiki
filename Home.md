@@ -30,3 +30,7 @@ ts.new_work_item('my_task', trigger)
 ts.application_name = 'notepad.exe'
 ts.save
 </pre>
+
+## See Also
+
+[Code Samples](https://github.com/djberg96/win32-taskscheduler/wiki/Code-Samples)

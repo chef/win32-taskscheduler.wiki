@@ -28,7 +28,7 @@ trigger = {
 
 ts.new_work_item('my_task', trigger)
 ts.application_name = 'notepad.exe'
-ts.save
+ts.save # 0.2.x only
 </pre>
 
 ## See Also

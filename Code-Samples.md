@@ -16,7 +16,7 @@
 ### Associate the TaskScheduler handle with a specific task without running it
 <pre>ts.activate('my_task')</pre>
 
-### Save the current task. Only sensical if a trigger has been set.
+### Save the current task. Only sensical if a trigger has been set. [DEPRECATED]
 <pre>
 ts.save # Default location
 ts.save("C:\\My Folder\\my_task.job") # Explicit location
